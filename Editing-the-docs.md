@@ -7,7 +7,7 @@ Here are some guidelines on how you can collaborate on editing the product docum
 
 ## How to request an edit
 
-Check our [guidelines for repository contributors](https://github.com/OutSystems/docs-product/blob/master/.github/CONTRIBUTING.md).
+Check our [guidelines for repository contributors](https://github.com/OutSystems/docs-product/blob/master/CONTRIBUTING.md).
 
 ## Documentation repositories
 
