@@ -1,4 +1,7 @@
 [Overview](https://github.com/OutSystems/docs-product/wiki/How-to-contribute-to-OutSystems-Documentation#Overview)
+[How to contribute?](https://github.com/OutSystems/docs-product/wiki/How-to-contribute-to-OutSystems-Documentation#How_to_contribute_?)
+[Overview](https://github.com/OutSystems/docs-product/wiki/How-to-contribute-to-OutSystems-Documentation#Overview)
+[Overview](https://github.com/OutSystems/docs-product/wiki/How-to-contribute-to-OutSystems-Documentation#Overview)
 
 ## Overview
 The OutSystems community is the reason we keep developing an amazing platform. We want you to be successful, so with that in mind, we want to give back even more.
