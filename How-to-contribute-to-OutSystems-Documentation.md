@@ -1,9 +1,15 @@
 [Overview](https://github.com/OutSystems/docs-product/wiki/How-to-contribute-to-OutSystems-Documentation#Overview)
-[How to contribute?](https://github.com/OutSystems/docs-product/wiki/How-to-contribute-to-OutSystems-Documentation#How_to_contribute_?)
-[Overview](https://github.com/OutSystems/docs-product/wiki/How-to-contribute-to-OutSystems-Documentation#Overview)
-[Overview](https://github.com/OutSystems/docs-product/wiki/How-to-contribute-to-OutSystems-Documentation#Overview)
+
+[How to contribute?](https://github.com/OutSystems/docs-product/wiki/How-to-contribute-to-OutSystems-Documentation#how-to-contribute)
+
+[Proposing a change](https://github.com/OutSystems/docs-product/wiki/How-to-contribute-to-OutSystems-Documentation#proposing-a-change)
+
+[Proposing new content](https://github.com/OutSystems/docs-product/wiki/How-to-contribute-to-OutSystems-Documentation#proposing-new-content)
+
+[Doing it as we do](https://github.com/OutSystems/docs-product/wiki/How-to-contribute-to-OutSystems-Documentation#doing-it-as-we-do)
 
 ## Overview
+
 The OutSystems community is the reason we keep developing an amazing platform. We want you to be successful, so with that in mind, we want to give back even more.
  
 We’ve decided to make our product documentation available to all of the community, letting you contribute and collaborate with us.
@@ -67,7 +73,6 @@ Creating new content for our knowledge ecosystem is invaluable to us. It means t
 You can propose new content to our community by doing the following:
  
 1. In the [GitHub repository](https://github.com/OutSystems?q=docs) to which you want to contribute, select the folder you want to add your new document to.
- 
 
 2. Click Create new file:
 
