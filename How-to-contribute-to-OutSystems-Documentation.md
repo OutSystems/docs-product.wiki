@@ -37,20 +37,20 @@ Anytime you stumble upon something that you feel could be better, here’s how y
  
 1. Click the Edit button. 
 
-    ![Edit button Mindtouch](images/edit-mindtouch.png)
+   ![Edit button Mindtouch](https://github.com/OutSystems/docs-product/blob/master/src/contributing/images/edit-mindtouch.png)
     
     The corresponding page opens in the GitHub repository.
  
 2. On the GitHub page, click the Edit icon. 
 
-    ![Edit button GitHub](images/edit-git.png)
+    ![Edit button GitHub](https://github.com/OutSystems/docs-product/blob/master/src/contributing/images/edit-git.png)
  
 3. A text editor opens. Make your changes in it.
  
-    ![GitHub Editor](images/editor-git.png)
+    ![GitHub Editor](https://github.com/OutSystems/docs-product/blob/master/src/contributing/images/editor-git.png)
  
 4. When you have finished your changes, scroll down in the editor, add a comment about your change and click Propose File Change. 
-    ![Proposed file change](images/propose-edit-git.png)
+    ![Proposed file change](https://github.com/OutSystems/docs-product/blob/master/src/contributing/images/propose-edit-git.png)
  
 And that's it! Your proposed changes are processed by our team and, **if approved**, made part of the documentation.
  
@@ -66,23 +66,23 @@ You can propose new content to our community by doing the following:
 
 2. Click Create new file:
 
-    ![Adding a new file](images/new-file-git.png)
+    ![Adding a new file](https://github.com/OutSystems/docs-product/blob/master/src/contributing/images/new-file-git.png)
  
 3. Give a name to your file in the format `[filename].md`:
 
-    ![New file name](images/new-name-git.png)
+    ![New file name](https://github.com/OutSystems/docs-product/blob/master/src/contributing/images/new-name-git.png)
  
 4. Add your content to the new file. To preview the content, click Preview.
 
-    ![Adding content](images/new-content-git.png)
+    ![Adding content](https://github.com/OutSystems/docs-product/blob/master/src/contributing/images/new-content-git.png)
  
 5. After you have added all the content, scroll down, add a description, and click Propose new file:
 
-    ![Proposing content](images/new-propose-git.png)
+    ![Proposing content](https://github.com/OutSystems/docs-product/blob/master/src/contributing/images/new-propose-git.png)
  
 6. To submit your new content for approval, click Create Pull Request:
 
-    ![Doing a pull request](images/new-request-git.png)
+    ![Doing a pull request](https://github.com/OutSystems/docs-product/blob/master/src/contributing/images/new-request-git.png)
  
 And that's it! Your proposed changes are processed by our team and, **if approved**, made part of the documentation.
  
