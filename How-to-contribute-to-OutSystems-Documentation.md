@@ -57,7 +57,11 @@ Anytime you stumble upon something that you feel could be better, here’s how y
 4. When you have finished your changes, scroll down in the editor, add a comment about your change and click **Propose file change**.
 
     ![Proposed file change](https://github.com/OutSystems/docs-product/blob/master/src/contributing/images/propose-edit-git.png)
- 
+
+5. To submit your changes for approval, click **Create pull request**.
+
+    ![Creating a new pull request](https://github.com/OutSystems/docs-product/blob/master/src/contributing/images/new-request-git.png)
+
 And that's it! Your proposed changes are processed by our team and, **if approved**, made part of the documentation.
  
 ## Proposing new content
