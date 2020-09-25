@@ -3,6 +3,7 @@
 * [Proposing a change](#proposing-a-change)
 * [Proposing new content](#proposing-new-content)
 * [Doing it as we do](#doing-it-as-we-do)
+* [Style guide](#style-guide)
 
 ## Overview
 
@@ -209,3 +210,6 @@ After you have completed your work and committed it to GitHub, you must submit a
  
 Your changes will be reviewed and, **if approved**, merged into the main repository.
 
+## Style guide
+
+To help you create and edit content, we prepared a [style guide](https://github.com/OutSystems/docs-validation/tree/master/style-guide). OutSystems staff uses the style guide to review all new content, including your pull requests. We created the style guide as a reference that you can back to when needed.  
