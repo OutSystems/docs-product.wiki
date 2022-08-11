@@ -71,6 +71,14 @@ And that's it! Your proposed changes are processed by our team and, **if approve
 Creating new content for our knowledge ecosystem is invaluable to us. It means that you are both knowledgeable and care about our community. 
  
 >If you have any question about how or where to propose new content, drop us a line at knowledge@outsystems.com
+
+## Creating new content from templates
+
+Depending on the type of content that you create, choose from these TK Templates:
+* [Concept](https://github.com/OutSystems/docs-validation/blob/master/templates/concept.md)
+* [Procedure](https://github.com/OutSystems/docs-validation/blob/master/templates/procedure.md)
+* [Process](https://github.com/OutSystems/docs-validation/blob/master/templates/process.md)
+* [Reference](https://github.com/OutSystems/docs-validation/blob/master/templates/reference.md)
  
 You can propose new content to our community by doing the following:
  
@@ -84,7 +92,7 @@ You can propose new content to our community by doing the following:
 
     ![New file name](https://github.com/OutSystems/docs-product/blob/master/src/contributing/images/new-name-git.png)
  
-4. Add your content to the new file. To preview the content, click **Preview**.
+4. Copy the content of a [template](#Creating-new-content-from-templates) to a new file and add your content to it. To preview the content, click **Preview**.
 
     ![Adding content](https://github.com/OutSystems/docs-product/blob/master/src/contributing/images/new-content-git.png)
  
