@@ -25,7 +25,6 @@ Our documentation is available in the following GitHub repositories:
  
 - [Product Documentation](https://github.com/OutSystems/docs-product/)
 - [Support Documentation](https://github.com/OutSystems/docs-support/)
-- [Best Practices](https://github.com/OutSystems/docs-bestpractices/)
 - [How-to Guides](https://github.com/OutSystems/docs-howtos/)
  
 In these repositories, you can make the following types of contributions:
