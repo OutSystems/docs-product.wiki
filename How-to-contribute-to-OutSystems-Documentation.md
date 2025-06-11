@@ -13,7 +13,7 @@ We’ve decided to make our product documentation available to all of the commun
  
 Have you found inaccurate information? Have you seen a how-to that needs to be updated? Now you can easily make these corrections yourself in GitHub.
  
-Help us make our documentation even more useful for everyone!
+Help us make our documentation even more useful for everyone.
  
 ## How to contribute?
  
