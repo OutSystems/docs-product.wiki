@@ -3,7 +3,6 @@
 * [Proposing a change](#proposing-a-change)
 * [Proposing new content](#proposing-new-content)
 * [Doing it as we do](#doing-it-as-we-do)
-* [Style guide](#style-guide)
 
 ## Overview
 
