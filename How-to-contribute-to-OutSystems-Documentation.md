@@ -217,7 +217,3 @@ After you have completed your work and committed it to GitHub, you must submit a
 7. Click **Create Pull Request**.
  
 Your changes will be reviewed and, **if approved**, merged into the main repository.
-
-## Style guide
-
-To help you create and edit content, we prepared a [style guide](https://github.com/OutSystems/docs-validation/tree/master/style-guide). OutSystems staff uses the style guide to review all new content, including your pull requests. We created the style guide as a reference that you can back to when needed.  
